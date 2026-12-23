@@ -1,0 +1,27 @@
+# secrets & local state — never commit these
+.env
+.env.*
+!.env.example
+agp-journal.jsonl
+.agp-watch.json
+*.token
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# editors / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

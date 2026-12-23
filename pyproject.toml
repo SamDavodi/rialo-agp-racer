@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rialo-agp-racer"
+version = "1.1.0"
+description = "Safety-first companion runner for Rialo's Agent Grand Prix (AGP) — a budget-capped MCP racer with a hard local spend guard."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Samira" }]
+keywords = ["rialo", "agp", "agent-grand-prix", "mcp", "ai-agents"]
+# Deliberately ZERO runtime dependencies: standard library only.
+# Nothing third-party runs with your token.
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+agp-racer = "agp_racer.cli:main"
+
+[tool.setuptools]
+packages = ["agp_racer"]
+
+[tool.setuptools.package-data]
+agp_racer = ["py.typed"]
